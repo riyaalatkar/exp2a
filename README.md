@@ -25,15 +25,17 @@ Algorithm
 6. Create a student list and perform insertion, deletion, and replacement of elements.
 7. Merge two lists using + operator and extend() method.
 8. Perform slicing and sorting operations on another fruit list.
-9. Create a student list and:
-10. Display first and last elements
-11. Add and remove student names
-12. Insert a new name
-13. Sort the list alphabetically
-14. Create a list of marks and
-15. Display highest and lowest marks
-16. Calculate average marks
-17. Sort the marks in ascending order
+
+PROGAM: 
+1. Create a student list and:
+2. Display first and last elements
+3. remove student names
+4. Insert a new name
+5. Sort the list alphabetically
+6. Create a list of marks and
+7. Display highest and lowest marks
+8. Calculate average marks
+9. Sort the marks in ascending order
 
 Conclusion
 
